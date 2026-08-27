@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-08-27T14:33:43+03:00">
+<yml_catalog date="2026-08-27T14:48:28+03:00">
   <shop>
     <name>CHAIKA</name>
-    <company>ЗАМЕНИТЕ: юридическое лицо</company>
-    <url>https://ЗАМЕНИТЕ-адрес-сайта.ru</url>
+    <company>ИП Корелов Михаил Алексеевич, ИНН 772792848520</company>
+    <url>https://chaikastore.ru/</url>
     <currencies>
       <currency id="RUR" rate="1"/>
     </currencies>
