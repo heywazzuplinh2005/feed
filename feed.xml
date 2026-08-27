@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-08-27T14:33:43+03:00">
+  <shop>
+    <name>CHAIKA</name>
+    <company>ЗАМЕНИТЕ: юридическое лицо</company>
+    <url>https://ЗАМЕНИТЕ-адрес-сайта.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">одежда, обувь и аксессуары</category>
+      <category id="2" parentId="1">сумки и аксессуары</category>
+      <category id="3" parentId="2">ремни и пояса</category>
+      <category id="4" parentId="3">ремни</category>
+      <category id="5" parentId="1">одежда для взрослых</category>
+      <category id="6" parentId="5">брюки</category>
+      <category id="7" parentId="6">брюки для взрослых</category>
+      <category id="8" parentId="5">джемперы, толстовки и кардиганы</category>
+      <category id="9" parentId="8">свитшоты для взрослых</category>
+      <category id="10" parentId="5">платья</category>
+      <category id="11" parentId="10">платья для взрослых</category>
+    </categories>
+    <offers>
+      <offer id="AW25BT01-09-XS/S" available="true">
+        <name>Узкий кожаный ремень, Черный, XS/S, Chaika, женский</name>
+        <vendor>Chaika</vendor>
+        <url>https://market.yandex.ru/card/slug/4985183068?businessId=13400864</url>
+        <price>6990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/12808467/picf37f1ac1b3a4f3c33c4766dbc0999e9f/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/10878359/pice005e610ea1659350ab8b43ca486ca40/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/1738691/pic1bb41a5b5f1bbe101da34acffe1b8ac7/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/14744312/pic539945d3e0ccd2a3b0ea9572888d4dda/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/12374069/pic8c26c6337fb0f37849c3e7d488251057/orig</picture>
+        <description><![CDATA[<p>Узкий кожаный ремень Chaika: стиль и комфорт для женщин Элегантный черный ремень Chaika выполнен из гладкой коровьей кожи, что обеспечивает долговечность и прочность изделия. Размер M/L подойдет для большинства женщин и девочек. Серебристая пряжка из устойчивого к царапинам сплава придает ремню стильный и современный вид. Застежка-автомат обеспечивает быструю и удобную фиксацию ремня на талии. Ремень подходит к любым джинсам или брюкам, создавая гармоничный и стильный образ. Состав: 100% натуральная кожа Стиль: повседневный Цвет: черный Особенности модели: без особенностей Цвет фурнитуры: серебристый Застежка: пряжка-автомат Выбирая узкий кожаный ремень Chaika, вы получаете стильный аксессуар, который станет незаменимым элементом вашего гардероба и подчеркнет вашу индивидуальность.</p>]]></description>
+      </offer>
+      <offer id="SS25BT01-серый-M-L" available="true">
+        <name>Ремень замшевый, Коричневый, M/L, Chaika</name>
+        <vendor>Chaika</vendor>
+        <url>https://market.yandex.ru/card/zamshevyy-remen-serogo-tsveta-m-l/103813967182?do-waremd5=n6kH3b8T58O70fEZEsIYUg&amp;businessId=13400864&amp;ogV=-12</url>
+        <price>9190</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>4</categoryId>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/12654018/pica1e8b476d05e7c2f4201c54cdc48ec65/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/11519844/pic52814a97c0a141a585b77d26011c9259/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/11444127/pic56ae2b17b4778c67cdcf2a947be05c31/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/12504989/picf782b7f19c04e2a7d4d4a08b396089e8/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/11923862/pic86c15e434b87cdf8905b4f6e22d1c8bb/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/11505439/pic22f85e9fd0823f45a879fedc30d693a3/orig</picture>
+        <description><![CDATA[<ul><li>Классический ремень из замшевой коровьей кожи, простроченный по краям, подойдет к любым джинсам или брюкам</li><li>Приятная на ощупь золотистая пряжка выполнена из устойчивого к царапинам сплава</li></ul><br/>Состав:<br/>Верх: 100% натуральная кожа<br/>Подкладка: 100% натуральная кожа<br/><br/>Обмеры изделия: <br/>XS-S: Длина ремня 96 см , ширина ремня 3 см<br/>M-L: Длина ремня 103 см, ширина ремня 3 см<br/><br/>Параметры модели: 82/60/90/176 см<br/>Размер на модели: XS-S<br/><br/>Рекомендации по уходу: храните изделие в тени подальше от источников тепла, избегайте попадания влаги, подвешивайте для хранения.]]></description>
+      </offer>
+      <offer id="SS26PA12-61-S" available="true">
+        <name>Брюки, Бордовый, S, Chaika</name>
+        <vendor>Chaika</vendor>
+        <url>https://market.yandex.ru/card/bryuki-bordovyy-s-chaika/5508389559?do-waremd5=9-aktDRMyBoIHMiHy16kXw&amp;businessId=13400864&amp;ogV=-12</url>
+        <price>8993</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>7</categoryId>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/11381395/piceae27d1a986ea5473e9ccd7178671e49/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/1579007/pic5f38697e122becce06f1a9d2783d4ea3/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/229624/pic4792532976f48eb02f4b28949e829d87/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/7762037/pice98b910b181b006c0e0940f361b94704/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/5393751/pic15e1b22d9472cdbc64aeef71de989760/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/16231678/picf4a7b0b89a61168ec86b03766c0d718f/orig</picture>
+        <description><![CDATA[<p>Брюки Chaika: стиль и комфорт Брюки Chaika из плотного футера Хондэ – это отражение ритма самого оживленного района в Сеуле. Бордовый цвет и аккуратная отделка делают модель стильной и универсальной для разных сочетаний. Прямой крой и комфорт Прямой крой брюк формирует чистый силуэт и остается удобным в движении. Мягкая посадка и эластичный пояс бережно фиксируются на талии, не сковывая движения в течение всего дня. Карманы по бокам добавляют функциональности, а аккуратная отделка и фактура материала делают модель подходящей для разных сочетаний. Размер и сезон Брюки подходят для женщин с обхватом бедер 88 см и обхватом талии 64 см. Размер на бирке – S. Модель всесезонная, поэтому вы сможете носить ее в любое время года. Выбирайте брюки Chaika для стильного и комфортного образа!</p>]]></description>
+      </offer>
+      <offer id="SS26SS02-61-S" available="true">
+        <name>Свитшот с вышивкой, Бордовый, S, Chaika</name>
+        <vendor>Chaika</vendor>
+        <url>https://market.yandex.ru/card/svitshot-s-vyshivkoy-bordovyy-s-chaika/5508462992?do-waremd5=WCSmGURAe4zp6XaCAdCeEQ&amp;businessId=13400864&amp;ogV=-12</url>
+        <price>8790</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>9</categoryId>
+        <picture>https://avatars.mds.yandex.net/get-mpic/22240636/pic9c0315ae7b40e5be2f335df88dab0864/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/937819/pic087a71dcafa12ece69d5a5502fb220bc/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/12237531/pic7c56ee960dd9e67e88b5dd3b00db2d45/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/5397243/pic0bae89e7cdb88174f05523c6780b115e/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/15433107/picaef0b17464441e392ced0f357eff3fc6/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/12447901/pic229adbc4786951b05b70f032ca7e9b98/orig</picture>
+        <description><![CDATA[<p>Свитшот с вышивкой от Chaika - стильный и комфортный выбор для взрослых. Свитшот выполнен из плотного футера Хондэ, который отражает ритм самого оживленного района в Сеуле. Этот материал обеспечивает тепло и уют в прохладную погоду, а также сохраняет форму после многочисленных стирок. Свободный крой со спущенной линией плеча создает расслабленный силуэт, который не сковывает движения. Минималистичная вышивка на груди добавляет характер и делает модель особенной, сохраняя при этом сдержанный внешний вид. Манжеты и пояс из мягкого кашкорсе аккуратно фиксируют посадку, а продуманная обработка горловины обеспечивает удобство на каждый день. Выбирая свитшот с вышивкой от Chaika, вы получаете стильный, комфортный и качественный продукт, который станет отличным дополнением к вашему гардеробу.</p>]]></description>
+      </offer>
+      <offer id="SS26DR02-123-S" available="true">
+        <name>Платье мини в цветочек, Голубой, S, Chaika</name>
+        <vendor>Chaika</vendor>
+        <url>https://market.yandex.ru/card/platye-mini-v-tsvetochek-goluboy-s-chaika/5508041653?do-waremd5=el5Pr3L9hOwQwa-07X2yPg&amp;businessId=13400864&amp;ogV=-12</url>
+        <price>14990</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>11</categoryId>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/13404543/pic9c2b36a16f0fe7d2b87662e73fce9f6d/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/249073/pic733e66570cd0a6659b2dff251f9db702/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/5098262/pic1ade243746d4946925766910efa61a4d/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/13372973/pic790e0cfeb2874955da3d70535115234e/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-marketpic/16231678/pic742a07cb8f597e965e0ee3b7d9c50d07/orig</picture>
+        <description><![CDATA[<p>Платье мини в цветочек от Chaika - это стильное и комфортное решение для любого случая. Платье выполнено в голубом цвете с флористическим принтом, что придает ему неповторимый шарм и изящество. Особенностью платья является его мягкая посадка по фигуре. Благодаря регулируемой посадке, пояс завязывается на спинке и позволяет менять силуэт, делая его более свободным или подчеркивая талию. Лиф с запахом создает аккуратный вырез, легкая сборка по талии добавляет мягкости силуэту, а подкладка делает модель комфортной в носке. Платье мини в цветочек от Chaika - это не просто одежда, это отражение вашего стиля и индивидуальности.</p>]]></description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
